@@ -1,7 +1,8 @@
 streamlit
-xgboost
 pandas
 numpy
-shap
 scikit-learn
+xgboost
+shap
+matplotlib
 openpyxl
